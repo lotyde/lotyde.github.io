@@ -29,11 +29,11 @@ about:
 
 ## About Me
 
-I am an early-career botanist, evolutionary biologist, naturalist, and educator. I use geospatial and bioinformatic tools to understand and preserve plant diversity. I model environmental processes, including human activity, that drive biodiversity patterns across space and time. I am especially interested in applying this framework to strengthen conservation and agricultural systems. 
+I am an early-career botanist, evolutionary biologist, naturalist, and educator. I use geospatial and bioinformatic tools to understand and preserve plant diversity. I model environmental processes, including human activity, that drive biodiversity patterns across space and time. I am especially interested in applying this framework to strengthen conservation and crop systems. 
 
-I am a PhD student in the [Florida Museum of Natural History](https://www.floridamuseum.ufl.edu/) affiliated with the [IFAS School of Natural Resources and Environment](https://snre.ifas.ufl.edu/). My dissertation research uses bellflowers [Asterales: Campanulaceae] as a model system to unravel how geoclimatic and anthropogenic processes lead to disjunct biogeographic patterns in the Mediterranean Basin. This includes modelling how bellflower populations will respond to ongoing environmental change in the future. My fieldwork is currently focused in the southern Aegean region, Greece.
+I am a PhD student in the [Florida Museum of Natural History](https://www.floridamuseum.ufl.edu/) affiliated with the [UF-IFAS School of Natural Resources and Environment](https://snre.ifas.ufl.edu/). My dissertation research uses bellflowers [Asterales: Campanulaceae] as a model system to unravel how geoclimatic and anthropogenic processes lead to disjunct biogeographic patterns in the Mediterranean Basin. This includes modelling how bellflower populations will respond to ongoing environmental change. My fieldwork is focused in the southern Aegean region, Greece.
 
-A North Carolina native, my scientific interests blossomed from the time I spent outdoors in the Blue Ridge Mountains and the Coastal Plain. After my undergraduate studies, I worked variously as an ecological technician, educator, and data science consultant. I remain involved in research collaborations studying systems found closer to home. 
+A North Carolina native, my scientific interests blossomed from the time I spent outdoors in the Blue Ridge Mountains and the Coastal Plain. After my undergraduate studies, I worked variously as an ecological technician, educator, and data science consultant. I remain involved in research collaborations studying systems closer to home. 
 
 
 ::: {.grid}
