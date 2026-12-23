@@ -1,1 +1,1 @@
-Sitemap: https://lotyde.github.io/personal_website/sitemap.xml
+Sitemap: https://lotyde.github.io/sitemap.xml
