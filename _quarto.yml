@@ -1,7 +1,7 @@
 project:
   type: website
   resources:
-    - cv.pdf
+    - cv_public.pdf
   output-dir: _site
   
 website:
@@ -13,7 +13,7 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: cv.pdf
+      - href: cv_public.pdf
         text: CV
         target: _blank
 
