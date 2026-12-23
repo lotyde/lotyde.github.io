@@ -1,21 +1,24 @@
 project:
   type: website
-
+  resources:
+    - cv.pdf
+  output-dir: _site
+  
 website:
-  title: "lotyde.github.io"
+  title: "Miles Buddy"
+  site-url: https://lotyde.github.io
   navbar:
+    background: "#800020"
+    foreground: "#ffffff"
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: cv.pdf
+        text: CV
+        target: _blank
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
-    toc: true
-
-editor: visual
-
+    toc: false

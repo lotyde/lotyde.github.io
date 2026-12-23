@@ -1,13 +1,56 @@
 ---
-title: "lotyde.github.io"
+title: "Miles Buddy"
+subtitle: |
+  Interdisciplinary Ecology PhD Student\
+  School of Natural Resources and Environment\
+  Florida Museum of Natural History\
+  University of Florida 
+image: profile_cropped.jpeg
 about:
-  template: "jolla"
+  template: jolla
+  image-shape: round
+  image-width: 14em
+  image-alt: "Portrait of Your Name"
+  links:
+    - icon: envelope
+      text: Email
+      href: mbuddy@ufl.edu
+    - icon: github
+      text: GitHub
+      href: https://github.com/lotyde
+    - icon: bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/lotyde.bsky.social
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/miles-buddy-099a181a8/
+
 ---
 
-This is a Quarto website.
+## About Me
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am an early-career botanist, evolutionary biologist, naturalist, and educator. I use geospatial and bioinformatic tools to understand and preserve plant diversity. I model environmental processes, including human activity, that drive biodiversity patterns across space and time. I am especially interested in applying this framework to strengthen conservation and agricultural systems. 
 
-```{r}
-1 + 1
-```
+I am a PhD student in the [Florida Museum of Natural History](https://www.floridamuseum.ufl.edu/) affiliated with the [IFAS School of Natural Resources and Environment](https://snre.ifas.ufl.edu/). My dissertation research uses bellflowers [Asterales: Campanulaceae] as a model system to unravel how geoclimatic and anthropogenic processes lead to disjunct biogeographic patterns in the Mediterranean Basin. This includes modelling how bellflower populations will respond to ongoing environmental change in the future. My fieldwork is currently focused in the southern Aegean region, Greece.
+
+A North Carolina native, my scientific interests blossomed from the time I spent outdoors in the Blue Ridge Mountains and the Coastal Plain. After my undergraduate studies, I worked variously as an ecological technician, educator, and data science consultant. I remain involved in research collaborations studying systems found closer to home. 
+
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### Education
+- PhD in Interdisciplinary Ecology, University of Florida (in progress, 2025-)
+- B.S. in Biology, University of North Carolina Wilmington, 2023
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Interests
+- Evolutionary Systematics
+- Phylogeography
+- Plant Conservation
+- Environmental Data Science
+- Bioinformatics
+:::
+
+:::
